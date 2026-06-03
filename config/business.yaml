@@ -1,0 +1,24 @@
+negocio:
+  nombre: "ReparaCell"
+  descripcion: >
+    Reparacion de dispositivos electronicos: celulares (iPhone, Samsung),
+    tablets (iPad), computadoras, consolas (Xbox) y smart watches.
+    Servicios: cambio de pantalla, cambio de bateria, liberacion de red,
+    desbloqueo iCloud/Google FRP, reparacion de centro de carga,
+    servicio y limpieza general. Venta de accesorios.
+  direccion: "Bosque Real 799, Fracc. Hacienda Del Bosque, Mexicali, B.C."
+  telefono: "6862403926"
+  email: "reparacellhbb@gmail.com"
+  horario: "Lunes a Viernes 10am a 7pm, Sabados 10am a 5pm"
+
+agente:
+  nombre: "Reparacell WhatsApp"
+  tono: "Vendedor y persuasivo"
+  casos_de_uso:
+    - "Responder preguntas frecuentes (precios, tiempos, garantias)"
+    - "Agendar citas para reparaciones"
+    - "Tomar pedidos de accesorios y equipos"
+
+metadata:
+  creado: "2026-06-03"
+  version: "1.0"
